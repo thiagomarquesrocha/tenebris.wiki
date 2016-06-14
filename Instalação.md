@@ -1,8 +1,22 @@
 # 1. Instalação
 
+Existe dois branchs ativos no projeto
+
+**master** -> Atualizações feitas pelo Lucas
+
+**front**  -> Atualizações feitas pelo Thiago
+
 ## 1.1 Clonando o projeto
 
-`git clone https://github.com/thiagomarques2015/tenebris.git /tenebris`
+`$ git clone https://github.com/thiagomarques2015/tenebris.git /tenebris`
+
+Depois de clonar o projeto, certifique-se de que você está visualizando o branch master
+
+```git
+$ git branch
+  front
+* master
+```
 
 ## 1.2 Instalando o banco de dados
 
