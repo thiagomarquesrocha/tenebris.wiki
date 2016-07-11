@@ -80,7 +80,7 @@ Listar as obras compatíveis com o perfil do usuário
 ]
 ```
 
-## 4. Recomendar obras com filtragem colaborativa e baseada em conteúdo
+## 4. Recomendar obras com técnica híbrida (colaborativa e baseada em conteúdo)
 
 Listar as obras compatíveis com o perfil do usuário e avaliadas por outros usuários
 
