@@ -15,3 +15,103 @@ Listar as obras que foram cadastradas por um determinado usuário
 ***
 
 **id** - Onde xxx é o id do usuário que deseja visualizar suas obras
+
+## 2. Recomendar obras com a filtragem colaborativa
+
+Listar as obras que foram recomendadas pelos usuários
+
+**URL**: /obra/recomendacao/avaliacao
+
+**Parâmetros**: ?userId=XXX&qtd=XX
+
+* userId = Id do usuário que deseja visualizar as obras recomendas para ele
+* qtd = Quantidade de obras que deseja receber como recomendação
+
+**Retorno**:
+
+``` Javascript
+
+[
+    {
+        "id":33,
+        "instituicao":"est",
+        "area":"computação e informática",
+        "autor":"thiago",
+        "titulo":"teste",
+        "resumo":"asdsadas",
+        "data":"2016-07-03",
+        "avaliacao":0,
+        "file":"1467573438582.pdf",
+        "media":0.0
+    },
+    ...
+]
+```
+
+## 3. Recomendar obras com a filtragem baseada em conteúdo
+
+Listar as obras compatíveis com o perfil do usuário
+
+**URL**: /obra/recomendacao/perfil
+
+**Parâmetros**: ?userId=XXX&qtd=XX
+
+* userId = Id do usuário que deseja visualizar as obras recomendas para ele
+* qtd = Quantidade de obras que deseja receber como recomendação
+
+**Retorno**:
+
+``` Javascript
+
+[
+    {
+        "id":33,
+        "instituicao":"est",
+        "area":"computação e informática",
+        "autor":"thiago",
+        "titulo":"teste",
+        "resumo":"asdsadas",
+        "data":"2016-07-03",
+        "avaliacao":0,
+        "file":"1467573438582.pdf",
+        "media":0.0
+    },
+    ...
+]
+```
+
+## 4. Recomendar obras com filtragem colaborativa e baseada em conteúdo
+
+Listar as obras compatíveis com o perfil do usuário e avaliadas por outros usuários
+
+**URL**: /obra/recomendacao
+
+**Parâmetros**: ?userId=XXX&qtd=XX
+
+* userId = Id do usuário que deseja visualizar as obras recomendas para ele
+* qtd = Quantidade de obras que deseja receber como recomendação
+
+**Retorno**:
+
+``` Javascript
+
+{
+    "recommend": [
+        {
+            "id":33,
+            "instituicao":"est",
+            "area":"computação e informática",
+            "autor":"thiago",
+            "titulo":"teste",
+            "resumo":"asdsadas",
+            "data":"2016-07-03",
+            "avaliacao":0,
+            "file":"1467573438582.pdf",
+            "media":0.0
+        },
+        ...
+    ]
+}
+
+```
+
