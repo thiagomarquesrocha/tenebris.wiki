@@ -4,13 +4,13 @@ Os branchs do projeto serão nomeados da seguinte maneira:
 
 **master** -> Branch principal (versão estável)
 
-**Thiago 1.0, Build 1**  -> Atualizações feitas pelo Thiago na versão 1.0 Build 1
+**Thiago 1.0 build 1**  -> Atualizações feitas pelo Thiago na versão 1.0 Build 1
 
-**Thiago 1.0, Build 2**  -> Atualizações feitas pelo Thiago na versão 1.0 Build 2
+**Thiago 1.0 build 2**  -> Atualizações feitas pelo Thiago na versão 1.0 Build 2
 
-**Thiago 1.1, Build 1**  -> Atualizações feitas pelo Thiago na versão 1.1 Build 1
+**Thiago 1.1 build 1**  -> Atualizações feitas pelo Thiago na versão 1.1 Build 1
 
-**Desenvolvedor x.x, Build y**  -> Atualizações feitas pelo Desenvolvedor na versão x.x Build y
+**Desenvolvedor x.x build y**  -> Atualizações feitas pelo Desenvolvedor na versão x.x Build y
 
 Lembrando que o master somente o dono do repositório poderá jogar atualizações no branch.
 
@@ -23,6 +23,7 @@ Depois de clonar o projeto, certifique-se de que você está visualizando o bran
 ```git
 $ git branch
   front
+  Thiago 1.0 build 1
 * master
 ```
 
