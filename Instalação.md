@@ -8,7 +8,9 @@ Os branchs do projeto serão nomeados da seguinte maneira:
 
 **Thiago 1.0, Build 2**  -> Atualizações feitas pelo Thiago na versão 1.0 Build 2
 
-**Thiago 1.1, Build 1**  -> Atualizações feitas pelo Thiago na versão 1.0 Build 1
+**Thiago 1.1, Build 1**  -> Atualizações feitas pelo Thiago na versão 1.1 Build 1
+
+**Desenvolvedor x.x, Build y**  -> Atualizações feitas pelo Desenvolvedor na versão x.x Build y
 
 Lembrando que o master somente o dono do repositório poderá jogar atualizações no branch.
 
